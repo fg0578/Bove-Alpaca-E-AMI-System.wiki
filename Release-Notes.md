@@ -1,5 +1,5 @@
 # March 30, 2021
-[Version 2.24.1](#version)
+[Version 2.24.1](#alpaca-e-ami-system)
 
 
 
@@ -111,6 +111,6 @@ Product Features
 8. Over temperature protection system with alarm and automatic cut-off.
 9. RS232 or RS485 communication i
 
-# Version
+# Alpaca-E AMI System
 
 released with the following new functions, updates and bug fixed:
