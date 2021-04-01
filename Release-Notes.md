@@ -112,5 +112,5 @@ Product Features
 9. RS232 or RS485 communication i
 
 # Alpaca-E AMI System
-
-released with the following new functions, updates and bug fixed:
+## Version 2.24.1
+Version 2.24.1 released with the following new functions, updates, and bug fixed:
