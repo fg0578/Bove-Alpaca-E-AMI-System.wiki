@@ -1,5 +1,30 @@
 # March 30, 2021
-[Version2.24.1](#version2.24.1)
+[Version 2.24.1](#version)
+
+
+
+1. Water chiller > Bove confirms that SMC water chiller with cUL certificate would comply the requirements.
+2. Thermostatic bath > Bove contacted a manufacturer with CE certificate > Waiting for update.
+3. Resistance tester > I sent you some web pages and files > Waiting for your reply.
+
+After Bove confirmed all, then Melanite Group will negotiate with the buyer to get their confirmation as well. Then, we will continue the process.
+
+1. Water chiller > Bove confirms that SMC water chiller with cULermostaticcerthficate > Waitou some web pages and sisesnce Waiting for your reply.
+
+After Bove cofiles > Waiting for your reply.
+
+After Bove cofiles > Waiting for your reply.
+
+After Bove cofiles > Waiting for your reply.
+
+After Bove confirmed all, then Melanite Group will negotiate with the buyer to get their confirmation as well. Then, we will continue the process.
+
+1. Water chiller > Bove confirms that SMC waterequirementfacturer wesistance tester > I sent ting for update.
+3. Resistance tester > I sent ting for update.
+3. Resistance tester > I sent ting for update.
+3. Resistance tester > I sent you some web pages and files > Waiting for your reply.
+
+After Bove confirmed all, then Melanite Group will negotiate with the buyer to get their confirmation as well. Then, we will continue the process.
 
 BRTS series Black-body Cavity Calibration Bath is mainly used for calibrating non-contact infrared human body temperature measuring instruments such as red external ear thermometer and infrared forehead thermometer.
 
@@ -86,6 +111,6 @@ Product Features
 8. Over temperature protection system with alarm and automatic cut-off.
 9. RS232 or RS485 communication i
 
-# Version2.24.1
+# Version
 
 released with the following new functions, updates and bug fixed:
