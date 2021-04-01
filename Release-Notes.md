@@ -1,5 +1,5 @@
 # March 30, 2021
-[Version: 2.24.1](#Version-2.24.1)
+[Version: 2.24.1](#version-2.24.1)
 
 BRTS series Black-body Cavity Calibration Bath is mainly used for calibrating non-contact infrared human body temperature measuring instruments such as red external ear thermometer and infrared forehead thermometer.
 
