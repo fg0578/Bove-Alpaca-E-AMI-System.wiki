@@ -1,12 +1,19 @@
 # March 30, 2021
 [Version 2.24.1](#alpaca-e-ami-system)
 
+----------
+
 
 # Alpaca-E AMI System
 ## Version 2.24.1
 Version 2.24.1 released with the following new functions, updates, and bug fixed:
 
-* Time zone:
-	* The time zone is added to the cache, and the settings are not lost after re-login
-	* Changed time zone style
-	
+* Timezone:
+	* The timezone is added to the cache, and the settings are not lost after re-login;
+	* Changed Timezone Style;
+* Changed Pending Style while loading to new pages or submitting;
+* Remove "Push Data Log" in Meter Messages page;
+* Added Version Number in login page;
+* Changed Message Detail page to dynamically display different types of message;
+* Changed to daily report in Meter Details page;
+* Changed Meter Details page;
