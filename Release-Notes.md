@@ -1,6 +1,6 @@
 # March 30, 2021
 [Version 2.24.1](#version2241)
-
+# April 19, 2021
 [Version 2.25.1](#version2251)
 
 ----------
@@ -21,4 +21,3 @@ Version 2.24.1 released with the following new functions, updates, and bug fixed
 * Changed Meter Details page;
 
 ## Version2251
-![ss](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/6e9bfd07ec8a83f9e357793d2b4dacf648200e58/icon.png)
