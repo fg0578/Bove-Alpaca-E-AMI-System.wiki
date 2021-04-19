@@ -44,7 +44,7 @@ Version 2.25.1 released with the following new functions, updates, and bug fixes
 	![LoRaWAN OTAA](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/313696d58c3a5411268cdbdc2283883c3f605113/Photo%20Warehouse/20210419/LoRaWAN%20OTAA.png)
 * Meter Details
 	* Updated Meter Details page UI:
-	![Meter details](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/28b66976d73c44b146bd45abe6c4cb89b2c8dcd1/Photo%20Warehouse/20210419/Meter%20detail.png);
+	![Meter details](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/28b66976d73c44b146bd45abe6c4cb89b2c8dcd1/Photo%20Warehouse/20210419/Meter%20detail.png)
 	* Updated Meter Reading Report to monthly report;
 * Meter Messages
 	* Updated Meter Messages page UI and fields:
