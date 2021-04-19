@@ -1,1 +1,57 @@
-# RELEASE NOTES IN PROCESS
+# March 30, 2021
+[Version 2.24.1](#version2241)
+# April 19, 2021
+[Version 2.25.1](#version2251)
+
+----------
+
+
+# Alpaca-E AMI System
+## Version2241
+Version 2.24.1 released with the following new functions, updates, and bug fixes:
+
+* Timezone:
+	* The timezone is added to the cache, and the settings are not lost after re-login;
+	* Changed Timezone Style;
+* Changed Pending Style while loading to new pages or submitting;
+* Remove "Push Data Log" in Meter Messages page;
+* Added Version Number in login page;
+* Changed Message Detail page to dynamically display different types of message;
+* Changed to daily report in Meter Details page;
+* Changed Meter Details page;
+
+## Version2251
+Version 2.25.1 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Integrated GPRS protocol into Alpca-E AMI Software;
+* Added Release Notes function;
+* Integrated GPRS meter together while Import/Export;
+* Defined fileds while push data to thirdparty (API);
+### Updates
+* Dashboard
+	* Replaced "deveui" with "Name" in Latest Message;
+	* Replaced "deveui" with "Name" in Latest Alert;
+* Meter Register
+	* Updated available fields in list page:
+	![Meter list](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/3142cb9cf3245296986ca1c57c9a5f041823f642/Photo%20Warehouse/20210419/Meter%20list.png)
+	* Updated search with "Name" only;
+	* Updated Templates to two files (GPRS, LoRaWAN);
+* Add Meter
+	* Updated Add Meter page to three kinds:
+	![GPRS](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/313696d58c3a5411268cdbdc2283883c3f605113/Photo%20Warehouse/20210419/GPRS.png)
+	![LoRaWAＮ ABP](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/313696d58c3a5411268cdbdc2283883c3f605113/Photo%20Warehouse/20210419/LoRaWAN%20ABP.png)
+	![LoRaWAN OTAA](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/313696d58c3a5411268cdbdc2283883c3f605113/Photo%20Warehouse/20210419/LoRaWAN%20OTAA.png)
+* Meter Details
+	* Updated Meter Details page UI:
+	![Meter details](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/28b66976d73c44b146bd45abe6c4cb89b2c8dcd1/Photo%20Warehouse/20210419/Meter%20detail.png);
+	* Updated Meter Reading Report to monthly report;
+* Meter Messages
+	* Updated Meter Messages page UI and fields:
+	![Meter messages](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/43de724c36f449f07c7da8ff163b622e6c160013/Photo%20Warehouse/20210419/Meter%20messages.png)
+### Bug Fixes
+* Usage Report
+	* Fixed time logic: FROM date <= TO date;
+	* If FROM date = TO date, report shows the specied date's;
+* Fixed access control function;
+* Fixed Latest Message auto updating logic.
