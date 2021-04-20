@@ -58,7 +58,7 @@ Version 2.25.1 released with the following new functions, updates, and bug fixes
 * Fixed access control function;
 * Fixed Latest Message auto-updating logic.
 ## Version2252
-Version 2.25.2 released with the following new functions, updates, and bug fixes:
+Version 2.25.2 released with the following updates, and bug fixes:
 
 ### Updates
 * Deleted devices in dashboard map if don't have geoinformation;
