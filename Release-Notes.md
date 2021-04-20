@@ -60,10 +60,9 @@ Version 2.25.1 released with the following new functions, updates, and bug fixes
 ## Version2252
 Version 2.25.2 released with the following new functions, updates, and bug fixes:
 
-### New Functions
 ### Updates
 * Deleted devices in dashboard map if don't have geoinformation;
 * Deleted SYNC button in the dashboard;
 ### Bug Fixes
 * Updated memory cache for dashboard;
-* Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable; 
+* Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable;.
