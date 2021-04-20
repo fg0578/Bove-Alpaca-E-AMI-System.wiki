@@ -2,7 +2,8 @@
 [Version 2.24.1](#version2241)
 # April 19, 2021
 [Version 2.25.1](#version2251)
-
+# April 20, 2021
+[Version 2.25.2](#version2252)
 ----------
 
 
@@ -52,6 +53,16 @@ Version 2.25.1 released with the following new functions, updates, and bug fixes
 ### Bug Fixes
 * Usage Report
 	* Fixed time logic: FROM date <= TO date;
-	* If FROM date = TO date, report shows the specied date's;
+	* If FROM date = TO date, the report shows the specified date's;
 * Fixed access control function;
-* Fixed Latest Message auto updating logic.
+* Fixed Latest Message auto-updating logic.
+## Version2252
+Version 2.25.2 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+### Updates
+* Deleted devices in dashboard map if don't have geoinformation;
+* Deleted SYNC button in the dashboard;
+### Bug Fixes
+* Updated memory cache for dashboard;
+* Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable; 
