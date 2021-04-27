@@ -4,6 +4,8 @@
 [Version 2.25.1](#version2251)
 # April 20, 2021
 [Version 2.25.2](#version2252)
+# April 27, 2021
+[Version 2.25.3](#version2253)
 
 ---------------------------
 
@@ -65,4 +67,26 @@ Version 2.25.2 released with the following updates, and bug fixes:
 * Deleted SYNC button in the dashboard;
 ### Bug Fixes
 * Updated memory cache for dashboard;
-* Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable;.
+* Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable.
+* 
+## Version2253
+Version 2.25.3 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added downlink confirm windows in Meter Register page;
+* Added search by Deveui/GPRS address function;
+* Added token field in user profile page;
+### Updates
+* Deleted "DeviceID" field in Push Data Log page;
+* Changed field name from "devEUI" to "Name" in Messages page;
+* Changed DELETE button UI;
+* Removed GPRS downlink;
+### Bug Fixes
+* Fiexed profile cache bug;
+* Fixed available models bug for GPRS;
+* Fixed "Customization" model bug;
+* Fixed HHU message bug;
+* Fixed "Modify reporting cycle" bug;
+* Fixed dashboard cache bug;
+* Fixed model updating bug;
+* Fixed that the name does not appear in the confirmation page after import.
