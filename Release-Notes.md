@@ -6,6 +6,8 @@
 [Version 2.25.2](#version2252)
 # April 27, 2021
 [Version 2.25.3](#version2253)
+# May 11, 2021
+[Version 2.25.4](#version2254)
 
 ---------------------------
 
@@ -68,7 +70,7 @@ Version 2.25.2 released with the following updates, and bug fixes:
 ### Bug Fixes
 * Updated memory cache for dashboard;
 * Fixed decimal fields while single add/edit meter and batch import. Null value, INT value are acceptable.
-* 
+
 ## Version2253
 Version 2.25.3 released with the following new functions, updates, and bug fixes:
 
@@ -90,3 +92,18 @@ Version 2.25.3 released with the following new functions, updates, and bug fixes
 * Fixed dashboard cache bug;
 * Fixed model updating bug;
 * Fixed that the name does not appear in the confirmation page after import.
+
+## Version2254
+Version 2.25.4 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added feedback logic;
+
+![Feedback](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/12bdcadb908590ca791138a58b8e87c586a2e9fb/Photo%20Warehouse/20210511/Feedback.png)
+* Added user icon;
+### Updates
+* Updated some UI and names;
+* Updated permission logics;
+### Bug Fixes
+* Fixed font bug;
+* Fixed meter migration between companies.
