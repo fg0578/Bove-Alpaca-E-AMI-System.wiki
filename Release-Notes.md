@@ -8,6 +8,9 @@
 [Version 2.25.3](#version2253)
 # May 11, 2021
 [Version 2.25.4](#version2254)
+# May 24, 2021
+[Version 2.25.5](#version2255)
+
 
 ---------------------------
 
@@ -107,3 +110,14 @@ Version 2.25.4 released with the following new functions, updates, and bug fixes
 ### Bug Fixes
 * Fixed font bug;
 * Fixed meter migration between companies.
+
+## Version2255
+Version 2.25.5 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added company switching function in mobile end;
+### Updates
+* Changed time format to "YYYY-MM-DD hh:mm:ss";
+* Changed X/Y axis display;
+### Bug Fixes
+* Fixed push to third-party bug, lacked battery indicator for LoRaWAN & HHU.
