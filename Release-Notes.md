@@ -1,15 +1,18 @@
-# March 30, 2021
-[Version 2.24.1](#version2241)
-# April 19, 2021
-[Version 2.25.1](#version2251)
-# April 20, 2021
-[Version 2.25.2](#version2252)
-# April 27, 2021
-[Version 2.25.3](#version2253)
-# May 11, 2021
-[Version 2.25.4](#version2254)
+# June 1, 2021
+[Version 2.26.1](#version2261)
 # May 24, 2021
 [Version 2.25.5](#version2255)
+# May 11, 2021
+[Version 2.25.4](#version2254)
+# April 27, 2021
+[Version 2.25.3](#version2253)
+# April 20, 2021
+[Version 2.25.2](#version2252)
+# April 19, 2021
+[Version 2.25.1](#version2251)
+# March 30, 2021
+[Version 2.24.1](#version2241)
+
 
 
 ---------------------------
@@ -121,3 +124,13 @@ Version 2.25.5 released with the following new functions, updates, and bug fixes
 * Changed X/Y axis display;
 ### Bug Fixes
 * Fixed push to third-party bug, lacked battery indicator for LoRaWAN & HHU.
+
+## Version2261
+Version 2.26.1 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Integrated NB-IoT communication into Alpaca-E AMI System;
+### Updates
+* Added search by IMEI (NB-IoT) in Meter List page;
+### Bug Fixes
+* Fixed bug for analytic reports which superadmin access.
