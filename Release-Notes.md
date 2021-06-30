@@ -149,6 +149,7 @@ Version 2.27.1 released with the following new functions, updates, and bug fixes
 * Updated HHU time zone auto adjust function;
 * Updated monthly report UI;
 * While refresh website, the selected company won't change;
+* Updated import templates for LoRaWAN, GPRS, NB-IoT devices;
 ### Bug Fixes
 * Fixed attributes bugs;
 * Fixed NB-IoT meter "0" reading bug;
