@@ -1,3 +1,5 @@
+# June 29, 2021
+[Version 2.27.1](#version2271)
 # June 1, 2021
 [Version 2.26.1](#version2261)
 # May 24, 2021
@@ -134,3 +136,21 @@ Version 2.26.1 released with the following new functions, updates, and bug fixes
 * Added search by IMEI (NB-IoT) in Meter List page;
 ### Bug Fixes
 * Fixed bug for analytic reports which superadmin access.
+
+## Version2271
+Version 2.27.1 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added "Diameter" attribute;
+* Added "Tag" attribute;
+* Added "Space" function;
+* Added "Filter/Sorting" function in meter list page;
+### Updates
+* Updated HHU time zone auto adjust function;
+* Updated monthly report UI;
+* While refresh website, the selected company won't change;
+### Bug Fixes
+* Fixed attributes bugs;
+* Fixed NB-IoT meter "0" reading bug;
+* Fixed GPRS meter wrong reading bug;
+* Fixed company bounding error while editing meter.
