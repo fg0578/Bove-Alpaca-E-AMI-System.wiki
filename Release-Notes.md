@@ -1,3 +1,5 @@
+# July 14, 2021
+[Version 2.28.1](#version2281)
 # June 29, 2021
 [Version 2.27.1](#version2271)
 # June 1, 2021
@@ -155,3 +157,12 @@ Version 2.27.1 released with the following new functions, updates, and bug fixes
 * Fixed NB-IoT meter "0" reading bug;
 * Fixed GPRS meter wrong reading bug;
 * Fixed company bounding error while editing meter.
+
+## Version2281
+Version 2.28.1 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added Spanish version;
+* Added counter column in Meter List page;
+### Updates
+* Optimized the speed when switching companies.
