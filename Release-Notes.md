@@ -1,3 +1,5 @@
+# July 29, 2021
+[Version 2.29.1](#version2291)
 # July 14, 2021
 [Version 2.28.1](#version2281)
 # June 29, 2021
@@ -166,3 +168,16 @@ Version 2.28.1 released with the following new functions, updates, and bug fixes
 * Added counter column in Meter List page;
 ### Updates
 * Optimized the speed when switching companies.
+
+## Version2291
+Version 2.29.1 released with the following new functions, updates, and bug fixes:
+
+### New Functions
+* Added report export function;
+* Added filter function in report/advanced map page;
+* Added advanced map function;
+* Added individual report;
+### Updates
+* All month values are presented in shorthand;
+* Return to the dashboard by default while switching between companies;
+* The report query and export function can only view/export 31-day data (by day) or 10-year data (by month).
