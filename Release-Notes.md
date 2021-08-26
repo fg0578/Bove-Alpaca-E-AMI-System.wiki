@@ -1,3 +1,6 @@
+# August 26, 2021
+[FE Version 2.29.2](#fe_version2292)
+
 # July 29, 2021
 [Version 2.29.1](#version2291)
 # July 14, 2021
@@ -181,3 +184,9 @@ Version 2.29.1 released with the following new functions, updates, and bug fixes
 * All month values are presented in shorthand;
 * Return to the dashboard by default while switching between companies;
 * The report query and export function can only view/export 31-day data (by day) or 10-year data (by month).
+
+## FE_Version2292
+Frontend Version 2.29.2 released with the following bug fixes:
+
+### Bug Fixes
+* Fixed report bug in "Meter Detail" page.
