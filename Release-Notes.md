@@ -1,3 +1,7 @@
+# August 31, 2021
+[FE Version 2.29.3](#fe_version2293)
+[BE Version 4.16.2](#be_version4162)
+
 # August 26, 2021
 [FE Version 2.29.2](#fe_version2292)
 
@@ -187,6 +191,17 @@ Version 2.29.1 released with the following new functions, updates, and bug fixes
 
 ## FE_Version2292
 Frontend Version 2.29.2 released with the following bug fixes:
-
 ### Bug Fixes
 * Fixed report bug in "Meter Detail" page.
+
+## FE_Version2293
+## BE_Version4162
+Frontend Version 2.29.3 and Backend Version 4.16.2 released with the following new functions, updates, or bug fixes:
+### New Functions
+* Add sidebar while loading batch quantity in same GEO location;
+* Add new meter type: B95 VPW
+### Updates
+* Update UI;
+* Default loading function in "Usage" page changed to byMonth;
+* Redirect to homepage if user changes the language;
+* Update pagination function in "Comapny" & "Gateway" pages.
