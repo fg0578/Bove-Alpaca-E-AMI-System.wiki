@@ -215,7 +215,6 @@ Frontend Version 2.29.3 and Backend Version 4.16.2 released with the following n
 Frontend Version 2.29.3 and Backend Version 4.16.2 released with the following new functions, updates, or bug fixes:
 ### New Functions
 * Added Dark theme;
-![](Photo Warehouse/20210918/Dark Theme.png)
-
+![Dark Theme](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/db17f98d7795c9c3c6137ce5cffb4ede3eef95c6/Photo%20Warehouse/20210918/Dark%20Theme.png)
 * Added tooltip in [Add Meter] page;
 * Added notification mail option (default format) to the newly created user.
