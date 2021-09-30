@@ -1,3 +1,7 @@
+# September 30, 2021
+[FE Version 2.30.2](#fe_version2302)
+[BE Version 4.17.1](#be_version4171)
+
 # September 18, 2021
 [FE Version 2.30.1](#fe_version2301)
 [BE Version 4.16.3](#be_version4163)
@@ -212,9 +216,20 @@ Frontend Version 2.29.3 and Backend Version 4.16.2 released with the following n
 
 ## FE_Version2301
 ## BE_Version4163
-Frontend Version 2.29.3 and Backend Version 4.16.2 released with the following new functions, updates, or bug fixes:
+Frontend Version 2.30.1 and Backend Version 4.16.3 released with the following new functions, updates, or bug fixes:
 ### New Functions
 * Added Dark theme;
 ![Dark Theme](https://github.com/fg0578/Bove-Alpaca-E-AMI-System/blob/db17f98d7795c9c3c6137ce5cffb4ede3eef95c6/Photo%20Warehouse/20210918/Dark%20Theme.png)
 * Added tooltip in [Add Meter] page;
 * Added notification mail option (default format) to the newly created user.
+
+
+## FE_Version2302
+## BE_Version4171
+Frontend Version 2.30.2 and Backend Version 4.17.1 release the following new functions, updates, or bug fixes:
+### New Functions
+* Added new gateway model: Mbus DTU. Mbus DTU is used and only reads the Mbus meter. One Mbus DTU can be connected to multi Mbus meters, and after the connection is established, all Mbus meters should be deleted before deleting the Mbus DTU.
+* Added new meter communication: Mbus.
+### Updates
+* Removed batch import in gateway page.
+
