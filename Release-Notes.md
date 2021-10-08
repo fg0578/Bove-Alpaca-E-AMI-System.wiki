@@ -1,3 +1,6 @@
+# October 8, 2021
+[BE Version 4.17.2](#be_version4172)
+
 # September 30, 2021
 [FE Version 2.30.2](#fe_version2302)
 [BE Version 4.17.1](#be_version4171)
@@ -233,3 +236,7 @@ Frontend Version 2.30.2 and Backend Version 4.17.1 release the following new fun
 ### Updates
 * Removed batch import in gateway page.
 
+## BE_Version4172
+Backend Version 4.17.2 release the following new functions, updates, or bug fixes:
+### Bug Fixes
+* Change schedule interval to 10 minutes.
