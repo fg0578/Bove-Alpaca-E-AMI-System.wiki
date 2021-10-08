@@ -1,6 +1,6 @@
 # October 8, 2021
-[FE Version 2.30.3](#fe_version2303)
-[BE Version 4.17.5](#be_version4172)
+[FE Version 2.30.4](#fe_version2303)
+[BE Version 4.17.6](#be_version4172)
 
 # September 30, 2021
 [FE Version 2.30.2](#fe_version2302)
@@ -238,11 +238,12 @@ Frontend Version 2.30.2 and Backend Version 4.17.1 release the following new fun
 * Removed batch import in gateway page.
 
 
-## FE_Version2303
-## BE_Version4175
-Frontend Version 2.30.3 and Backend Version 4.17.5 release the following new functions, updates, or bug fixes:
+## FE_Version2304
+## BE_Version4176
+Frontend Version 2.30.4 and Backend Version 4.17.6 release the following new functions, updates, or bug fixes:
 ### Bug Fixes
 * Change schedule interval to 30 minutes;
 * Remove gateway ID for Mbus DTU;
 * Show MAC Address of Mbus DTU in "Gateway List" page;
-* Fix bug while register mbus meter.
+* Fix bug while register Mbus meter;
+* Fix gateway pagination bug.
