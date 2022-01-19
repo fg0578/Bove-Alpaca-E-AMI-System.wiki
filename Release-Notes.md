@@ -1,3 +1,6 @@
+# January 19, 2022
+[FE Version 2.30.5](#fe_version2305)
+
 # October 8, 2021
 [FE Version 2.30.4](#fe_version2303)
 [BE Version 4.17.6](#be_version4172)
@@ -247,3 +250,8 @@ Frontend Version 2.30.4 and Backend Version 4.17.6 release the following new fun
 * Show MAC Address of Mbus DTU in "Gateway List" page;
 * Fix bug while register Mbus meter;
 * Fix gateway pagination bug.
+
+## FE_Version2305
+Frontend Version 2.30.5 releases the following new functions, updates, or bug fixes:
+### Updates
+* The front end has added the mobile phone adaptation.
