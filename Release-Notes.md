@@ -1,3 +1,6 @@
+# February 23, 2022
+[BE Version 4.17.7](#be_version4177)
+
 # January 19, 2022
 [FE Version 2.30.5](#fe_version2305)
 
@@ -255,3 +258,8 @@ Frontend Version 2.30.4 and Backend Version 4.17.6 release the following new fun
 Frontend Version 2.30.5 releases the following new functions, updates, or bug fixes:
 ### Updates
 * The front end has added the mobile phone adaptation.
+
+## BE_Version4177
+Backend Version 4.17.7 release the following bug fixes:
+### Bug Fixes
+* Fix error indication on the meter details page.
