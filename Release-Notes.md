@@ -1,6 +1,6 @@
 # June 28, 2022
-[FE Version 2.30.6](#fe_version2306)
-[BE Version 4.17.8](#be_version4178)
+[FE Version 2.31.1](#fe_version2311)
+[BE Version 4.18.1](#be_version4181)
 
 # February 23, 2022
 [BE Version 4.17.7](#be_version4177)
@@ -268,7 +268,7 @@ Backend Version 4.17.7 release the following bug fixes:
 ### Bug Fixes
 * Fix error indication on the meter details page.
 
-## FE_Version2315
+## FE_Version2311
 ## BE_Version4181
 Frontend Version 2.31.1 and Backend Version 4.18.1 released with the following new functions, updates, or bug fixes:
 ### New Functions
