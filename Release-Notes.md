@@ -272,6 +272,6 @@ Backend Version 4.17.7 release the following bug fixes:
 ## BE_Version4181
 Frontend Version 2.31.1 and Backend Version 4.18.1 released with the following new functions, updates, or bug fixes:
 ### New Functions
-* Added a valve control state(75%open)
+* Added a valve control state(75%close)
 ### Updates
 * Update Meter Detail/Overview UI;
